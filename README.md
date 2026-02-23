@@ -1,10 +1,3 @@
-# Ryan - Next JS Portfolio Template
-#### Preview
-
- - [Demo](https://themewagon.github.io/ryan/)
-
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/ryan/)
 
 ## Getting Started
 
@@ -28,13 +21,5 @@ pnpm dev
 bun dev
 ```
 
-## Author 
-```
-Design and code is completely written by codescandy and development team. 
-```
 
-## License
 
- - Design and Code is Copyright &copy; <a href="url" target="_blank">codescandy</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
